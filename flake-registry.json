@@ -6,8 +6,11 @@
         "type": "indirect"
       },
       "to": {
-        "owner": "serokell",
+        "__final": true,
+        "lastModified": 1796288735,
+        "owner": "NixOS",
         "repo": "nixpkgs",
+        "rev": "dd3cfcafd3168dacca0c76edcb40f60247041ade",
         "type": "github"
       }
     },
